@@ -1,0 +1,1 @@
+ C:\\Users\\defaultuser0\\fortunity\\frontend\\.dart_tool\\flutter_build\\27e10025f9952d8feed5c572dfc207af\\native_assets.yaml: 
